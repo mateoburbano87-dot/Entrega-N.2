@@ -308,6 +308,19 @@ body {
 
 /* Estilos para el grid de características */
 
+.subtitulo{
+    font-size: 3.2rem;
+    color: var(--h2-color);
+    background: var(--h2-bg);
+    border-bottom: var(--h2-border);
+    border-radius: 2rem;
+    padding: 1rem;
+    margin: 0 auto;
+    width: 50rem;
+    text-align: center;
+    text-transform: capitalize; /* Capitalizar la primera letra de cada palabra */
+}
+
 .grid-caracteristicas {
     display: grid;
     grid-template-columns: 1fr 1fr;
