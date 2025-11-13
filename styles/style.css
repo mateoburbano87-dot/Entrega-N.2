@@ -141,6 +141,12 @@ h2{
     text-transform: capitalize; /* Capitalizar la primera letra de cada palabra */
 }
 
+/* Estilos para el encabezado h3 */
+
+h3{
+    font-family: "Fascinate Inline", system-ui;
+}
+
 p{
     font-family: "Amarante", serif;
 }
@@ -300,10 +306,121 @@ body {
     margin: 0 auto;
 }
 
-.subtitulo{
-    width: 50rem;
-    text-align: center;
-    margin: 0 auto;
-    border-radius: 2rem;
-    padding: 1rem;
+/* Estilos para el grid de características */
+
+.grid-caracteristicas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, auto);
+    gap: 2rem;
+    max-width: 120rem;
+    margin: 2rem auto;
 }
+
+.icon-sub {
+    width: 3rem;
+    height: 3rem;
+    color: var(--h3-color);
+    margin-right: 1rem;
+    vertical-align: middle;
+}
+
+.grid-perfil {
+    background-color: var(--table-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.grid-perfil h3 {
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.grid-perfil p {
+    font-size: 2rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.grid-metodos {
+    background-color: var(--table-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.grid-metodos h3 {
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.grid-metodos p {
+    font-size: 2rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.grid-seleccion {
+    background-color: var(--table-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.grid-seleccion h3 {
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.grid-seleccion p {
+    font-size: 2rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.grid-motivaciones{
+    background-color: var(--table-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.grid-motivaciones h3 {
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.grid-motivaciones p {
+    font-size: 2rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    text-align: justify;
+}
+
+
+
+
