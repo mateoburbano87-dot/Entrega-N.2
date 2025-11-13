@@ -299,3 +299,11 @@ body {
     width: 100%; 
     margin: 0 auto;
 }
+
+.subtitulo{
+    width: 50rem;
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 2rem;
+    padding: 1rem;
+}
