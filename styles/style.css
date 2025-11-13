@@ -1,0 +1,258 @@
+/* Reset de margenes y paddings */
+* {
+    margin: 0;
+    /* Eliminar margenes por defecto */
+    padding: 0;
+    /* Eliminar paddings por defecto */
+}
+
+/* Configuracion base para el tamaño de fuente y box-sizing */
+
+html {
+    font-size: 62.5%;
+    /* 1rem = 10px */
+    box-sizing: border-box;
+    /* Incluir padding y border en el tamaño total */
+}
+
+/* Aplicar box-sizing a todos los elementos */
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+/* root variables para colores y tipografia */
+
+:root {
+
+    /* ========== COLORES BASE - NOCHE PROFUNDA ========== */
+    --color-deep-night: #0a0a0f;
+    --color-midnight: #1a1a2e;
+    --color-dark-slate: #16213e;
+    --color-deep-blue: #0f1930;
+    --color-blood-burgundy: #2d0000;
+    --color-dark-crimson: #4a0000;
+    
+    /* ========== ACENTOS - TONOS SANGRE Y OXIDO ========== */
+    --color-blood-red: #8b0000;
+    --color-dark-blood: #660000;
+    --color-rust: #8b4513;
+    --color-dark-rust: #5d2f0a;
+    --color-bronze: #cd7f32;
+    --color-old-paper: #f5e6d3;
+    
+    /* ========== NEUTROS ADAPTADOS ========== */
+    --color-charcoal: #2f2f2f;
+    --color-dark-gray: #4a4a4a;
+    --color-medium-gray: #666666;
+    --color-light-gray: #8a8a8a;
+    --color-off-white: #e8e8e8;
+    --color-parchment: #f8f4e9;
+
+    /* ========== TÍTULOS Y ENCABEZADOS ========== */
+    --h1-color: var(--color-off-white);
+    --h1-bg: linear-gradient(135deg,
+            rgba(139, 0, 0, 0.3) 0%,
+            rgba(26, 26, 46, 0.8) 50%,
+            rgba(139, 0, 0, 0.3) 100%);
+    --h1-border: 2px solid var(--color-blood-red);
+    --h1-glow: 0 0 20px rgba(139, 0, 0, 0.4);
+    
+    --h2-color: var(--color-bronze);
+    --h2-bg: rgba(26, 26, 46, 0.9);
+    --h2-border: 1px var(--color-rust);
+    
+    --h3-color: var(--color-light-gray);
+    --h3-bg: rgba(139, 0, 0, 0.15);
+    
+    /* ========== TABLAS ========== */
+    --table-bg: rgba(26, 26, 46, 0.9);
+    --table-header-bg: linear-gradient(135deg,
+            var(--color-dark-crimson),
+            var(--color-blood-red));
+    --table-header-color: var(--color-off-white);
+    --table-row-even: rgba(139, 0, 0, 0.05);
+    --table-row-odd: rgba(26, 26, 46, 0.7);
+    --table-row-hover: rgba(139, 0, 0, 0.15);
+    --table-border: 1px solid var(--color-dark-crimson);
+    
+    /* ========== IMÁGENES ========== */
+    --image-border: 2px solid var(--color-rust);
+    --image-shadow: 0 8px 25px rgba(139, 0, 0, 0.3);
+    --image-caption-bg: var(--bg-overlay);
+    --image-caption-color: var(--color-bronze);
+    
+    /* ========== NAVEGACIÓN ========== */
+    --nav-bg: rgba(26, 26, 46, 0.95);
+    --nav-text: var(--color-light-gray);
+    --nav-hover: var(--color-blood-red);
+    --nav-active: var(--color-bronze);
+    
+    /* ========== BOTONES ========== */
+    --btn-primary-bg: linear-gradient(135deg,
+            var(--color-blood-red),
+            var(--color-dark-blood));
+    --btn-primary-text: var(--color-off-white);
+    --btn-primary-hover: linear-gradient(135deg,
+            var(--color-dark-blood),
+            var(--color-blood-red));
+    
+    /* ========== TEXTO ========== */
+    --text-primary: var(--color-off-white);
+    --text-secondary: var(--color-light-gray);
+    --text-muted: var(--color-medium-gray);
+    --text-accent: var(--color-bronze);
+    --text-danger: var(--color-blood-red);
+    
+    /* ========== EFECTOS ========== */
+    --shadow-color: rgba(0, 0, 0, 0.6);
+    --shadow-accent: rgba(139, 0, 0, 0.4);
+    --glow-primary: rgba(139, 0, 0, 0.3);
+}
+
+/* Estilos para el encabezado h1 */
+
+h1 {
+    font-family: "Bodoni Moda", serif;
+    font-size: 4rem;
+    color: var(--h1-color);
+    background: var(--h1-bg);
+    box-shadow: var(--h1-glow);
+    border-radius: 1rem;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin: 2rem 6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+}
+
+p{
+    font-family: "Amarante", serif;
+}
+
+/* Estilos globales para el body con fondo complejo */
+
+body {
+    background:
+        /* Gradiente principal oscuro */
+        linear-gradient(135deg,
+            #0a0a0f 0%,
+            #1a1a2e 25%,
+            #16213e 50%,
+            #2d0000 75%,
+            #0a0a0f 100%),
+
+        /* Textura sutil de patrones */
+        url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20h10v10H20V20zm40 40h10v10H60V60zm40-40h10v10h-10V20zm40 40h10v10h-10V60zM20 120h10v10H20v-10zm40 40h10v10H60v-10zm40-40h10v10h-10v-10zm40 40h10v10h-10v-10z' fill='%238b0000' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E"),
+
+        /* Overlay de ruido sutil */
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+
+    background-attachment: fixed; /* Fijar el fondo durante el scroll */
+    background-size: cover, 200px 200px, cover; /* Ajustar tamaños de fondo */
+    min-height: 100vh; /* Asegurar que el fondo cubra toda la altura de la ventana */
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+/*Estilos barra de navegacion*/
+
+.nav-bg{
+    background-color: var(--nav-bg) !important;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    margin: 0 auto;
+    width: 150rem;
+    border-bottom: 1px solid var(--nav-border);
+}
+
+.nav-bg a{
+    font-family: "Mouse Memoirs", sans-serif;
+    color: var(--nav-text) !important;
+    font-size: 2.8rem;
+    letter-spacing: 0.1rem; /* Espaciado de letras */
+    text-decoration: none;
+}
+
+.nav-link {
+    margin: 0 1.5rem; /* Espaciado entre enlaces */
+    padding: 0.5rem 1rem; /* Espaciado interno */
+    border-bottom: 1px solid transparent; /* Borde inferior */
+    transition: border-color 0.3s; /* Transición suave para el borde */
+}
+
+.nav-link:hover{ /* Evitar efecto hover en el titulo */
+    border-bottom: 1px solid var(--nav-hover); /* Borde inferior al pasar el mouse */
+}
+
+/* Centrar elementos del navbar */
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.navbar-nav .nav-item {
+    flex: 1; /* Cada item ocupa el mismo espacio */ 
+    text-align: center; /* Centrar el texto */
+}
+
+.navbar-nav .nav-link {
+    display: flex;
+    justify-content: center; /* Centrar horizontalmente */
+}
+
+.nav-link.active {
+    color: var(--nav-active) !important; /* Color para el enlace activo */
+    border-bottom: 2px solid var(--nav-active); /* Borde inferior para el enlace activo */
+}
+
+.nav-titulo {
+    pointer-events: none; /* Desactivar interacciones */
+}
+
+/* Estilos para el icono de navegación */
+
+.icon-nav {
+    width: 5rem; /* Ancho del icono */
+    height: 5rem; /* Altura del icono */
+    margin: auto 1rem; /* Espaciado alrededor del icono */
+    fill: var(--color-bronze); /* Color del icono */
+}
+
+/* Estilos del contenido principal de la primera sección */
+
+.container-intro {
+    display: grid;
+    grid-template-columns: 60rem 90rem;
+    gap: 2rem;
+    align-items: center; /* centrar verticalmente el grid */
+    justify-content: center; /* centar el grid */
+    margin: 4rem auto;
+    
+}
+
+.intro {
+    font-size: 2.2rem;
+    text-align: justify;
+    line-height: 1.6;
+    color: var(--text-primary);
+    padding: 1rem;
+    max-width: 120rem;
+    margin: 0 4rem; 
+    width: 90%;
+    grid-column: 1 / 2;
+}
+
+img {
+    width: 60%; /* Ajusta el tamaño de la imagen según sea necesario */
+    box-shadow: var(--image-shadow);
+    border-radius: 1rem;
+    margin: 0 auto; /* Centrar la imagen horizontalmente */
+    grid-column: 2 / 3;
+}
