@@ -445,6 +445,60 @@ body {
     width: 170rem;
 }
 
+/*Estilos tabla archivos*/
+
+.tabla-archivos {
+    width: 170rem;
+    margin: 2rem auto 6rem auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.titulo-tabla{
+    font-family: "Instrument Serif", serif;
+    font-size: 3.2rem;
+    color: var(--h2-color);
+    background: var(--h2-bg);
+    border-bottom: var(--h2-border);
+    padding: 1rem;
+    margin: 0 auto 2rem auto;
+    width: 170rem;
+    text-align: center;
+    text-transform: capitalize; /* Capitalizar la primera letra de cada palabra */
+}
+
+.tabla-archivos th,
+.tabla-archivos td {
+    color: var(--text-primary);
+    padding: 1.5rem;
+    text-align: left;
+    font-size: 2rem;
+}
+
+.tabla-archivos thead {
+    background: var(--table-header-bg);
+    color: var(--table-header-color);
+}
+
+.tabla-archivos tbody tr:nth-child(even) {
+    background-color: var(--table-row-even); 
+}
+
+.tabla-archivos tbody tr:nth-child(odd) {
+    background-color: var(--table-row-odd); 
+}
+
+.tabla-archivos tbody tr:hover {
+    background-color: var(--table-row-hover); 
+}
+
+.tabla-archivos th,
+.tabla-archivos td {
+    border-radius: 2rem;
+}
+
 /* Estilos para el pie de página */
 
 footer {
