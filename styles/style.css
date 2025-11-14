@@ -434,10 +434,15 @@ body {
     text-align: justify;
 }
 
-/*Estilos segunda pagina de la web*/
+/*Estilos pagina archivos de la web*/
 
-.intro.tabla{
-
+.intro-tabla{
+    font-size: 2.4rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    text-align: justify;
+    margin: 2rem auto;
+    width: 170rem;
 }
 
 /* Estilos para el pie de página */
