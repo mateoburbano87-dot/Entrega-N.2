@@ -434,6 +434,26 @@ body {
     text-align: justify;
 }
 
+/* Estilos para el pie de página */
+
+footer {
+    background-color: var(--nav-bg);
+    box-shadow: 0 -4px 12px var(--shadow-color);
+    border-radius: 2rem;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin: 4rem auto 2rem auto;
+    width: 150rem;
+    border-top: 1px solid var(--nav-border);
+}
+
+.footer {
+    font-family: "Amarante", serif;
+    font-size: 1.8rem;
+    color: var(--text-secondary);
+    margin: 0.5rem 0;
+}
+
 
 
 
