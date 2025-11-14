@@ -473,7 +473,7 @@ body {
 .tabla-archivos td {
     color: var(--text-primary);
     padding: 1.5rem;
-    text-align: left;
+    text-align: center;
     font-size: 2rem;
 }
 
