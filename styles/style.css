@@ -205,7 +205,7 @@ body {
     transition: border-color 0.3s; /* Transición suave para el borde */
 }
 
-.nav-link:hover{ /* Evitar efecto hover en el titulo */
+.nav-link:hover { /* Evitar efecto hover en el titulo */
     border-bottom: 1px solid var(--nav-hover); /* Borde inferior al pasar el mouse */
 }
 
@@ -227,10 +227,10 @@ body {
     justify-content: center; /* Centrar horizontalmente */
 }
 
-.nav-link.active {
-    color: var(--nav-active) !important; /* Color para el enlace activo */
-    border-bottom: 2px solid var(--nav-active); /* Borde inferior para el enlace activo */
-}
+/* .nav-link.active { 
+    color: var(--nav-active);
+    border-bottom: 2px solid var(--nav-active); 
+} */
 
 .nav-titulo {
     pointer-events: none; /* Desactivar interacciones */
@@ -432,6 +432,12 @@ body {
     color: var(--text-secondary);
     line-height: 1.6;
     text-align: justify;
+}
+
+/*Estilos segunda pagina de la web*/
+
+.intro.tabla{
+
 }
 
 /* Estilos para el pie de página */
