@@ -1095,8 +1095,8 @@ footer {
 
 /* Celulares grandes (576px - 767px) =*/
 @media screen and (max-width: 767px) {
-    /* Ajustar navegación - mantener funcionalidad Bootstrap pero mejorar visual */
-    .nav-bg {
+
+    .nav-bg { /* Ajustar navbar y conservar la funcionalidad de bootstrap */
         width: 98%;
         padding: 0.5rem 1rem;
     }
@@ -1228,7 +1228,6 @@ footer {
 
 /* Celulares pequeños (320px - 575px) */
 @media screen and (max-width: 575px) {
-    /* Ajustes finales para pantallas muy pequeñas */
     .nav-bg a {
         font-size: 1.8rem;
     }
