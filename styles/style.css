@@ -1294,41 +1294,12 @@ footer {
     }
 
     .tabla-archivos table,
-    .tabla-patrones table {
+    .tabla-patrones table { 
         min-width: 700px;
     }
 
     /* Ajustar footer */
     .footer {
-        font-size: 1.4rem;
-    }
-}
-
-/* Dispositivos pequeños (hasta 320px)*/
-@media screen and (max-width: 320px) {
-    /* Ajustes extremos para pantallas muy pequeñas */
-    h1 {
-        font-size: 1.8rem;
-    }
-
-    .subtitulo,
-    .sub2,
-    .titulo-tabla {
-        font-size: 1.8rem;
-    }
-
-    .nav-bg a {
-        font-size: 1.6rem;
-    }
-
-    .intro,
-    .inicio,
-    .intro-tabla,
-    .intro-patrones,
-    .intro-expedientes,
-    .p5,
-    .p4,
-    .p4-grid {
         font-size: 1.4rem;
     }
 }
