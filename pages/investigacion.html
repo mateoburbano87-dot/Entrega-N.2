@@ -1,11 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>La Investigación</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--Bootstrap-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mouse+Memoirs&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fascinate+Inline&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/style.css"><!--CSS-->
 </head>
+
 <body>
-    
+
+    <header>
+        <h1>Investigacion</h1>
+    </header>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary nav-bg">
+        <div class="container-fluid">
+            <a class="navbar-brand nav-link nav-titulo">Expedientes X</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../index.html">
+                            <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-miterlimit="10">
+                                    <path
+                                        d="M9.5 17v2.5m2-4v4m2-2.5v2.5m4.588-5H15.5l-4-2l-3.735 2H4.912m4.588-4V1.625m4 8.875V1.625M15.5 22l-4 1.5l-4-1.5v-3.5l4-3l4 3z" />
+                                    <path d="m19.5 18.5l-3-8.5l-3 .5l-2 2l-2-2l-3-.5l-3 8.5" />
+                                    <path d="m15.5 21l4-2.5h3l-3-8.5V5l-8-4.5l-8 4.5v5l-3 8.5h3l4 2.5" />
+                                </g>
+                            </svg>El Lado Oscuro</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./archivos.html">
+                            <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path fill="#ffffff"
+                                    d="M1 21V6h2v13h17v2zm4-4V2h7l2 2h9v13zm2-2h14V6h-7.825l-2-2H7zm0 0V4z" />
+                            </svg>Archivos Criminales</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./patrones.html">
+                            <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+                                viewBox="0 0 24 24">
+                                <circle cx="4.02" cy="4.015" r="3" fill="#ffffff" />
+                                <path fill="#ffffff"
+                                    d="M15.03 12.025a2.99 2.99 0 0 0-2-2.816v-2.38a2.99 2.99 0 0 0 1.807-1.814h2.367a2.99 2.99 0 0 0 1.816 1.816v2.38a3.001 3.001 0 1 0 2-.005V6.83a2.993 2.993 0 1 0-3.816-3.816h-2.367a2.993 2.993 0 1 0-3.807 3.82v2.374a2.983 2.983 0 0 0 0 5.632v2.375a2.99 2.99 0 0 0-1.827 1.823H6.838a2.99 2.99 0 0 0-1.818-1.82v-2.375a2.999 2.999 0 1 0-2-.006v2.38a2.993 2.993 0 1 0 3.815 3.821h2.37a2.993 2.993 0 1 0 3.825-3.817v-2.38a2.99 2.99 0 0 0 2-2.817" />
+                                <circle cx="20.02" cy="20.035" r="3" fill="#ffffff" />
+                            </svg>Patrones en la Sombra</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./expedientes.html">
+                            <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+                                viewBox="0 0 24 24">
+                                <path fill="#ffffff"
+                                    d="M18 9.5A2.492 2.492 0 0 0 13.511 8H10.49a2.436 2.436 0 1 0 .46 1h2.101a2.5 2.5 0 1 0 4.95.5M20 5h-3V2a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v3H4v1h16ZM5 17H4a4 4 0 0 0-4 4v3h8l-1-1l2-2Zm15 0h-1l-4 4l2 2l-1 1h8v-3a4 4 0 0 0-4-4m-9 3h2v4h-2zm1-2l-1 2h2z" />
+                            </svg>Expedientes Secretos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+                                viewBox="0 0 24 24">
+                                <g fill="none" stroke="#ffffff" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12s4.477 10 10 10" />
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M13 2.05S16 6 16 12m-5 9.95S8 18 8 12s3-9.95 3-9.95M2.63 15.5H12m-9.37-7h18.74" />
+                                    <path
+                                        d="M21.879 17.917c.494.304.463 1.043-.045 1.101l-2.567.291l-1.151 2.312c-.228.459-.933.234-1.05-.334l-1.255-6.116c-.099-.48.333-.782.75-.525z"
+                                        clip-rule="evenodd" />
+                                </g>
+                            </svg>La Investigación</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <h2 class="subtitulo">Propósito y Objetivos de Esta Investigación</h2>
+        <p class="p5">
+            Esta página web nace con el propósito fundamental de servir como recurso educativo y de consulta
+            sobre uno de los fenómenos criminales más complejos y perturbadores: el asesino en serie. A través
+            del análisis detallado de cinco de los casos más emblemáticos, buscamos proporcionar una comprensión
+            profunda de los patrones psicológicos, métodos operativos y factores sociales que caracterizan a
+            estos individuos. El objetivo no es sensationalizar el horror, sino desglosarlo de manera metódica
+            para extraer lecciones valiosas que contribuyan al avance de la criminología y la psicología forense.
+            Cada perfil está diseñado para ofrecer insights que puedan ser útiles tanto para estudiantes como
+            para profesionales en el campo de la investigación criminal.
+        </p>
+
+        <h3 class="sub2">Valor Académico y de Investigación</h3>
+        <p class="p5">La selección de estos cinco asesinos seriales responde a un criterio académico cuidadosamente
+            establecido. Cada caso representa una tipología criminal distinta y ha contribuido significativamente
+            al desarrollo de técnicas de perfilamiento psicológico. Al estudiar figuras como Ted Bundy, Ed Gein,
+            Jeffrey Dahmer, John Wayne Gacy y Jack el Destripador de manera comparativa, esta plataforma busca
+            identificar patrones comunes y divergencias cruciales que han ayudado a reformular los protocolos
+            de investigación criminal a nivel mundial. El contenido está estructurado para servir como material
+            de referencia en cursos de criminología, psicología forense y derecho penal, proporcionando análisis
+            basados en evidencia y fuentes verificadas.</p>
+
+        <h3 class="sub2">Prevención y Concienciación Social</h3>
+        <p class="p5">Más allá del interés académico, esta iniciativa persigue un objetivo preventivo y de
+            concienciación
+            social. Al comprender los mecanismos psicológicos y las circunstancias que pueden llevar al desarrollo
+            de conductas criminales extremas, la sociedad puede trabajar de manera más efectiva en la identificación
+            temprana de factores de riesgo y en la implementación de estrategias de intervención. La página busca
+            desmitificar la figura del asesino en serie, presentando no como monstruos sobrenaturales sino como
+            productos de complejas interacciones entre predisposiciones psicológicas, experiencias traumáticas
+            y factores ambientales. Esta comprensión nuanceada es esencial para desarrollar políticas públicas
+            más efectivas en materia de seguridad y salud mental.</p>
+
+        <h3 class="sub2"> Análisis Comparativo y Evolución Criminal</h3>
+        <p class="p5">
+            Un objetivo central de esta plataforma es facilitar el análisis comparativo entre diferentes
+            perfiles criminales. Al examinar paralelamente aspectos como la selección de víctimas, métodos
+            de operación, motivaciones psicológicas y comportamiento durante los procesos judiciales, los
+            visitantes pueden identificar patrones evolutivos en el crimen serial. Esta perspectiva histórica
+            y comparativa permite apreciar cómo han evolucionado tanto las técnicas criminales como los
+            métodos investigativos a lo largo del tiempo. La página sirve como un observatorio del desarrollo
+            de la criminología moderna, mostrando cómo casos específicos han influido en procedimientos
+            policiales, reformas legales y avances en el perfilamiento psicológico.
+        </p>
+
+        <h3 class="sub2"> Accesibilidad y Difusión del Conocimiento</h3>
+        <p class="p5">
+            En la era digital, el conocimiento especializado debe ser accesible para todos los interesados.
+            Esta página web democratiza el acceso a información criminológica de calidad que tradicionalmente
+            estaba reservada a académicos y profesionales. Al presentar contenido complejo de manera organizada,
+            visualmente atractiva y pedagógica, buscamos bridge la brecha entre la investigación especializada
+            y el público general interesado en entender estos fenómenos. Cada sección está diseñada para
+            ser comprensible sin sacrificar el rigor académico, haciendo que el estudio del comportamiento
+            criminal sea accesible para estudiantes, escritores, investigadores independientes y cualquier
+            persona con un interés genuino en la materia.
+        </p>
+
+        <h3 class="sub2"> Perspectiva Ética y Responsable</h3>
+        <p class="p5">
+            Es crucial destacar que el objetivo último de esta investigación no es glorificar la violencia
+            ni sensationalizar el sufrimiento de las víctimas. Por el contrario, la página mantiene un
+            enfoque respetuoso y ético, centrándose en el análisis criminológico mientras honra la memoria
+            de quienes perdieron la vida. Cada caso se presenta con la seriedad que merece, evitando el
+            morbo y enfatizando las lecciones que pueden extraerse para prevenir futuras tragedias. El
+            contenido está cuidadosamente curado para servir a propósitos educativos mientras se mantiene
+            la dignidad de todas las personas involucradas en estos trágicos eventos.
+        </p>
+    </main>
+
+
+    <!--Pie de pagina-->
+    <footer>
+
+        <p class="footer">&copy; 2025 Analisis de Asesinos en Serie. Todos los derechos Reservados</p>
+        <p class="footer"> Este sitio web tiene fines educativos e informativos.</p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>
