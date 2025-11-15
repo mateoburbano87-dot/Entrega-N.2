@@ -612,6 +612,60 @@ body {
     align-content: center;
 }
 
+img{
+    margin: 1rem auto;
+    border-radius: 2rem;
+    background-color: var(--bg-card);
+    border: var(--image-border);
+    box-shadow: var(--image-shadow);
+}
+
+.descripcion-img {
+    font-family: "Amarante", serif;
+    font-size: 1.8rem;
+    color: var(--image-caption-color);
+    background-color: var(--image-caption-bg);
+    text-align: center; 
+    padding: 0.5rem; 
+    margin-top: 1rem;
+}
+
+.p4{
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    font-size: 2.5rem;
+    text-align: justify;
+    line-height: 1.6;
+    color: var(--text-primary);
+    padding: 1rem;
+    max-width: 100rem; 
+    width: 100%; 
+    margin: 0 auto;
+}
+
+.p4-grid {
+    grid-column: span 2 / span 2;
+    grid-column-start: 1;
+    grid-row-start: 4;
+    font-size: 2.8rem;
+    text-align: justify;
+    line-height: 1.6;
+    color: var(--text-primary);
+    padding: 1rem;
+    width: 100%; 
+    margin: 2rem auto;
+}
+
+.subtitulo.grid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: span 2 / span 2;
+    grid-column-start: 1;
+    grid-row-start: 3;
+    margin: 2rem auto;
+}
+
 /* Estilos para el contenedor de Ted Bundy */
 
 .bundy-container h3{
@@ -626,8 +680,8 @@ body {
 
 .bundy-container {
     display: grid;
-    grid-template-columns: 50rem 50rem;
-    grid-template-rows: 10rem 50rem 7rem;
+    grid-template-columns: 60rem 60rem;
+    grid-template-rows: 10rem 60rem 7rem;
     justify-content: center;
     margin: 0 auto;
 }
@@ -647,63 +701,150 @@ body {
     margin-bottom: 2rem;
     padding: auto;
 }
-.imagen-detalles {
-    width: 50rem;
-    height: 60rem;
-    box-shadow: var(--image-shadow);
-    border-radius: 1rem; 
-    border: var(--image-border);
+
+/*Estilos para el coontenedor de Ed Gein */
+
+.gein-container h3{
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
 }
 
-.descripcion-img {
-    font-family: "Amarante", serif;
-    font-size: 1.8rem;
-    color: var(--image-caption-color);
-    background-color: var(--image-caption-bg);
-    text-align: center; 
-    padding: 0.5rem; 
-    margin-top: 1rem;
+.gein-container {
+    display: grid;
+    grid-template-columns: 60rem 60rem;
+    grid-template-rows: 10rem 60rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
 }
 
-.p4{
-    grid-column: 2 / 3;
+.contenedor-img-gein {
+    grid-column: 1 / 2;
     grid-row: 2 / 3;
-    font-size: 2rem;
-    text-align: justify;
-    line-height: 1.6;
-    color: var(--text-primary);
-    padding: 1rem;
-    max-width: 100rem; 
-    width: 100%; 
-    margin: 0 auto;
-}
-
-.p4-grid {
-    grid-column: span 2 / span 2;
-    grid-column-start: 1;
-    grid-row-start: 4;
-    font-size: 2.3rem;
-    text-align: justify;
-    line-height: 1.6;
-    color: var(--text-primary);
-    padding: 1rem;
-    max-width: 100rem; 
-    width: 100%; 
-    margin: 0 auto;
-}
-
-.subtitulo.grid {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    grid-column: span 2 / span 2;
-    grid-column-start: 1;
-    grid-row-start: 3;
-    margin: 2rem auto;
 }
 
+.grid-titulo-gein {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    margin-bottom: 2rem;
+    padding: auto;
+}
 
+/* Estilos para el contenedor de Jeffrey Dahmer */
 
+.dahmer-container h3{
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.dahmer-container {
+    display: grid;
+    grid-template-columns: 60rem 60rem;
+    grid-template-rows: 10rem 60rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.contenedor-img-dahmer {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-titulo-dahmer {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    margin-bottom: 2rem;
+    padding: auto;
+}
+
+/* Estilos para el contenedor de John Wayne Gacy */
+
+.gacy-container h3{
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.gacy-container {
+    display: grid;
+    grid-template-columns: 60rem 60rem;
+    grid-template-rows: 10rem 60rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.contenedor-img-gacy {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-titulo-gacy {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    margin-bottom: 2rem;
+    padding: auto;
+}
+
+/* Estilos para el contenedor de Jack el Destripador */
+
+.jack-container h3{
+    font-size: 2.8rem;
+    color: var(--h3-color);
+    background: var(--h3-bg);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.jack-container {
+    display: grid;
+    grid-template-columns: 60rem 60rem;
+    grid-template-rows: 10rem 60rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.contenedor-img-jack {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-titulo-jack {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    margin-bottom: 2rem;
+    padding: auto;
+}
 
 /* Estilos para el pie de página */
 
