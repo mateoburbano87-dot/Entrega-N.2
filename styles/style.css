@@ -504,11 +504,6 @@ body {
     background-color: var(--table-row-hover); 
 }
 
-.tabla-archivos th,
-.tabla-archivos td {
-    border-radius: 2rem;
-}
-
 /* Estilos pagina Patrones de Crimen */
 
 .intro-patrones{
@@ -552,11 +547,6 @@ body {
 
 .tabla-patrones tbody tr:hover {
     background-color: var(--table-row-hover); 
-}
-
-.tabla-patrones th,
-.tabla-patrones td {
-    border-radius: 2rem;
 }
 
 .seccion-comparacion h2{
